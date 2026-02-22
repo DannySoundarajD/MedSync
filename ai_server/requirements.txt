@@ -1,0 +1,15 @@
+flask
+flask-cors
+pyngrok
+torch
+torchvision
+torchaudio
+transformers
+accelerate
+bitsandbytes
+sentencepiece
+einops
+librosa
+firebase-admin
+requests
+twilio

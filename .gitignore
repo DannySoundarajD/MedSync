@@ -1,0 +1,22 @@
+# Firebase credentials
+ai_server/firebase_credentials.json
+ai_server/medsync_credentials.json
+
+# Environment files
+.env
+*.env
+
+# Node
+node_modules/
+
+# Flutter/Dart
+.dart_tool/
+build/
+*.g.dart
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE
+.idea/
+.vscode/
+*.iml
